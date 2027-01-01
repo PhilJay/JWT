@@ -300,3 +300,7 @@ val response = http.send(request, HttpResponse.BodyHandlers.ofString())
 ## Documentation
 
 For a detailed guide, please visit Apple's pages on [token based APNs authentication](https://developer.apple.com/documentation/usernotifications/establishing-a-token-based-connection-to-apns), [verifying a user](https://developer.apple.com/documentation/signinwithapplerestapi/verifying_a_user) and [generating and validating tokens](https://developer.apple.com/documentation/signinwithapplerestapi/generate_and_validate_tokens). [jwt.io](https://jwt.io) is a good page for "debugging" tokens.
+
+## More from the author
+
+[Sightline, a Mac screen recorder and screenshot editor](https://sightlinemac.com/).
